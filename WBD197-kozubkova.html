@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Heated Rivalry</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+    #souhrn:checked ~ .souhrn { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+    #seriál:checked ~ .seriál { display: block; }
+    #děj:checked ~ .děj { display: block; }
+    img {width: 180px;
+        float: left;
+        margin-right: 12px ;
+        
+    }
+    section {
+        background-color: LightSteelBlue;
+        padding: 12px;
+    }
+    body  {
+        margin: 0;
+    }
+        h1 { 
+            text-align: center;
+        }
+        .tabs {
+            max-width: 800px;
+            margin: 60px auto;
+        }
+    .tabs p, .tab-head {
+        padding: 12px;
+        background-color: SteelBlue;
+        border: 5px solid MidnightBlue;
+        border-radius: 24px;
+        font-size: 28px;
+        margin: 0;
+    }
+    .tab-head {
+        position: relative;
+        display: inline-block;
+        top: 5px;
+        left: 20px;
+        border-radius: 24px 24px 0 0;
+    }
+    .tab-switch:checked + label { border-bottom-color: SteelBlue }
+    .modra {
+        background-color: CornflowerBlue;
+    }
+    .gradient {
+        height: 100px;
+        background: linear-gradient(LightSteelBlue, CornflowerBlue);
+    }
+    .akordeon p {
+        max-height: 0;
+        overflow: hidden;
+        background: SteelBlue;
+        padding: 0 12px;
+        transition: all 1s ease;
+    }
+    input[type="checkbox"]:checked + p { max-height: 200px; }
+    .akordeon input {
+        display: none;
+    }
+    .akordeon label {
+        background: SteelBlue;
+        display: block;
+        padding: 12px;
+        cursor: pointer;
+        background: linear-gradient(SteelBlue, Moccasin, SteelBlue);
+    }
+    .akordeon p, .akordeon label {
+        max-width: 800px;
+        margin: auto;
+    }
+    
+    </style>
+</head>
+<body>
+    <a class="odkaz odkaz-zpět" href="index.html">Zpět na hlavní stránku</a>
+    <section>
+        <h1>Heated Rivalry</h1>
+        <div class="tabs">
+            <input type="radio" name="tab-switch" class="tab-switch" id="souhrn">
+            <label class="tab-head" for="souhrn">Souhrn</label>
+            <input type="radio" name="tab-switch" class="tab-switch" id="seriál">
+            <label class="tab-head" for="seriál">Seriál</label>
+            <input type="radio" name="tab-switch" class="tab-switch" id="děj">
+            <label class="tab-head" for="děj">Děj</label>
+            <p class="souhrn"> 
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Heated_Rivalry.svg/960px-Logo_Heated_Rivalry.svg.png">
+                je kanadský televizní seriál z prostředí ledního hokeje, který vytvořil scenárista, režisér a producent Jacob Tierney pro kanadskou mediální společnost Bell Media (streamovací služba Crave). Jedná se o adaptaci knižní série Game Changers od kanadské autorky Rachel Reid.   
+            </p>
+            <p class="seriál">
+                <img src="https://people.com/thmb/pahfJs2NNfTSGVuVRa42HkLl_ko=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2)/Hudson-Williams-and-Connor-Storrie-Golden-Globes-011126-8eff63765fcb47288567040d41618568.jpg">
+                První série se vysílala v listopadu a prosinci 2025 na kanadské streamovací službě Crave a také na HBO Max. Dne 12. prosince 2025 bylo oznámeno, že seriál bude pokračovat druhou sérií. 
+            </p>
+            <p class="děj">
+                <img src=https://www.pride.com/media-library/connor-storrie-as-ilya-rozanov-and-hudson-williams-as-shane-hollander.png?id=62265116&width=980>
+                Kanaďan Shane Hollander a Rus Ilya Rozanov jsou dva profesionální hokejisté v Major League Hockey (fiktivní verze National Hockey League) a hvězdní sportovci konkurenčních týmů Montreal Metros (Montreal Canadiens) a Boston Raiders (Boston Bruins). Mimo led se mezi nimi rozvíjí utajený vztah. I další hokejisté, jako například kapitán New York Admirals (New York Rangers) Scott Hunter, se potýkají s nutností utajovat své homosexuální vztahy.
+            </p>
+        </div>
+    </section>
+
+    <div class="gradient"></div>
+
+    <section class="modra">
+        <div class="akordeon">
+            <label for="rookies">Rookies</label>
+            <input type="checkbox" id="rookies">
+            <p>
+                In December 2008, young hockey players Shane Hollander of Canada and Ilya Rozanov of Russia meet before the International Prospect Cup final, which Russia wins. Six months later, Ilya is picked first at the Major League Hockey (MLH) draft by the Boston Raiders, and Shane is picked second by the Montreal Metros. The two have a chance encounter at the hotel gym later that night. Canada beats Russia at the following year's Prospect Cup final. After filming a commercial together in summer 2010, Shane and Ilya become aroused while showering side-by-side, leading them to meet clandestinely at their hotel and have oral sex. The MLH stokes a perceived rivalry between them during their rookie season, including at an All-Star Game in February 2011. There, Ilya tells Shane his hotel room number, prompting another tryst. After exchanging numbers, plans to have sex in Montreal fall through when their game there is cancelled. Four months later, Shane wins Rookie of the Year at the MLH Awards. At the after-party, the pair argue on a balcony when Shane perceives Ilya as a sore loser. Ilya kisses Shane, but Shane fears they will be seen and hastily leaves.
+            </p>
+            <label for="olympians">Olympians</label>
+            <input type="checkbox" id="olympians">
+            <p>
+                Shane and Ilya begin sexting over the course of two years, including before their game in fall 2013, after which they meet at Shane's apartment and have penetrative sex for the first time. During the 2014 Winter Olympics in Sochi, Ilya begins ignoring Shane's texts after his Russian hockey team performs poorly. Following a discussion with his friends Scott Hunter and Carter Vaughn, where the latter commends the bravery of presumably gay figure skaters performing in conservative Russia, Shane attempts to support Ilya in person, but is met with hostility. At a gala, Ilya's friend Svetlana saves him from speaking with both of their overbearing fathers. She leaves Ilya alone with his past sexual partner who is his coach's son, Sasha; Ilya rejects Sasha's proposition to hook up. As Ilya continues to ignore Shane, Ilya's team goes on to win the MLH championship. In the summer of 2014, while backstage at the MLH awards, Shane expresses frustration with Ilya for being distant. Ilya proposes a meeting that night, during which the two have sex again. Afterward, Ilya shuts down when Shane asks about his comfort in Russia, causing Shane to leave feeling dejected.
+            </p>
+            <label for="hunter">Hunter</label>
+            <input type="checkbox" id="hunter">
+            <p>
+                Four months before the 2014 Winter Olympics, Scott steps into a smoothie shop and orders a smoothie recommended by an employee named Kip. That night, Scott finally breaks a scoring slump. Driven by superstition, Scott returns to the smoothie shop before each home game and orders the same thing while subtly flirting with Kip. While playing away, Scott loses games against the Raiders and the Metros. After the latter, Shane and Scott brawl when Scott compares him to Ilya. At a fundraiser where Kip serves food, Scott asks Kip back to his house. They have sex, after which Scott asks Kip to move in with him. After two months together, Kip's friend Elena warns him that Scott being closeted is demoralizing Kip. Scott speaks about being orphaned at age 12 and finding family in hockey. After Scott declines to join a hangout at a gay bar for Kip's birthday, Kip leaves Scott's apartment and goes home to his father, where he breaks down crying. Scott watches from outside as Kip celebrates his birthday and admission to graduate school with his friends.
+            </p>
+        </div>
+
+    </section>
+</body>
+</html>

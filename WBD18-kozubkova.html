@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulář by A. Kozubková</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Grenze+Gotisch:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Satisfy&display=swap');
+    body {
+        background-color: rgb(130, 197, 199);
+    }
+    form {
+        background-color: rgb(192, 156, 90);
+        padding: 12px;
+        font-family: Grenze Gotisch;
+        font-size: 32px;
+        border-radius: 24px;
+    }
+    form p {
+        background-color: rgb(182, 110, 51);
+        padding: 12px;
+        margin: 24px 0;
+        display: flex;
+        border-radius: 24px;
+        box-shadow: 0 2px 10px rgb(201, 14, 160);
+    }
+    label {
+        width: 320px;
+        display: inline-block;
+    }
+    .tlacitko {
+        background: black;
+        color: beige;
+        padding: 16px 32px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    
+    }
+    .tlacitko:hover {
+        scale: 1.2;
+    }
+  </style>
+</head>
+<body>
+    <a class="odkaz odkaz-zpět" href="index.html">Zpět na hlavní stránku</a>
+    <form>
+        <p>
+        <label for="Jmeno">Jméno*</label>
+        <input type="text" name="Jmeno" id="Jmeno" required>
+        </p>
+        <p>
+            <label for="sleep">Dnes jsem se dobře vyspal</label>
+            <input type="checkbox" name="sleep" id="sleep">
+        </p>
+        <p>
+            <label for="mood">Moje dnešní nálada: </label>
+            mizerná
+            <input type="radio" name="mood" value="5">
+            <input type="radio" name="mood" value="4">
+            <input type="radio" name="mood" value="3">
+            <input type="radio" name="mood" value="2">
+            <input type="radio" name="mood" value="1">
+            úžasná
+            </p>
+            <p>
+                <label for="file">Foto</label>
+                <input type="file" name="file" id="file">
+            </p>
+            <p>
+                <label for="barva">Oblíbená barva: </label>
+                <input type="color" name="barva" id="barva">
+            </p>
+            <p>
+                <label for="datum">Datum narození</label>
+                <input type="date" name="datum" id="datum">
+            </p>
+            <p>
+                <label for="no">Oblíbené číslo</label>
+                <input type="number" name="no" id="no">
+            </p>
+            <p>
+                <label for="heslo">Heslo</label>
+                <input type="password" name="heslo" id="heslo">
+            </p>
+            <input type="hidden" name="secret" value="123456xxx">
+            <input class="tlacitko" type="reset" value="Smazat vše">
+            <input class="tlacitko" type="submit" value="Poptat">
+    
+    </form>
+
+</body>
+</html>

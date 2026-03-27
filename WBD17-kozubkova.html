@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie by Andrea Kozubková</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Satisfy&display=swap');
+    body {
+        font-family: Poppins;
+        align-content: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .wrapper {
+        width: 800px;
+        height: 420px;
+        border: 5px solid rgb(26, 97, 230);
+        border-radius: 24px;
+        margin: auto;
+        background: rgb(108, 129, 247);
+        padding: 24px;
+        box-sizing: border-box;
+        display: flex;
+        gap: 24px;
+        overflow: scroll;
+    }
+    .box {
+        flex-shrink: 0;
+        border: 5px solid rgb(26, 97, 230); 
+        width: 320px;
+        height: 100%;
+        box-sizing: border-box;
+        border-radius: 24px;
+        background: rgb(183, 157, 233);
+        overflow: hidden;
+    }
+    
+    .image img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .content { padding: 12px;}
+    h2 { margin: 0; margin-bottom: 8px;}
+    p { margin: 0;}
+  </style>
+</head>
+<body>
+    <a class="odkaz odkaz-zpět" href="index.html">Zpět na hlavní stránku</a>
+    <div class="wrapper">
+        <div class="box">
+            <div class="image">
+                <img src="https://images.alphacoders.com/435/thumb-1920-435997.jpg" alt="kočička">
+            </div>
+            <div class="content">
+                <h2>Kočička</h2>
+                <p>Meow MEOW meOW MEow</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="image">
+                <img src="https://as2.ftcdn.net/v2/jpg/09/28/09/03/1000_F_928090380_25b18YGIo5qKfOoDUWrMTvNUM4WPgAEG.jpg" alt="kočička">
+            </div>
+            <div class="content">
+                <h2>Kočička</h2>
+                <p>Meow MEOW meOW MEow</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="image">
+                <img src="https://images3.alphacoders.com/553/553936.jpg" alt="kočička">
+            </div>
+            <div class="content">
+                <h2>Kočička</h2>
+                <p>Meow MEOW meOW MEow</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="image">
+                <img src="https://p4.wallpaperbetter.com/wallpaper/469/961/88/cat-look-muzzle-norwegian-forest-cat-hd-wallpaper-preview.jpg" alt="kočička">
+            </div>
+            <div class="content">
+                <h2>Kočička</h2>
+                <p>Meow MEOW meOW MEow</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="image">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/036/257/751/small_2x/ai-generated-of-a-playful-cat-chasing-a-feather-toy-generative-ai-photo.jpg" alt="kočička">
+            </div>
+            <div class="content">
+                <h2>Kočička</h2>
+                <p>Meow MEOW meOW MEow</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="image">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.sC7MXvQi3DmFCmru9uQmRgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="kočička">
+            </div>
+            <div class="content">
+                <h2>Kočička</h2>
+                <p>Meow MEOW meOW MEow</p>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
